@@ -59,7 +59,7 @@ https://accounts.google.com/o/oauth2/auth?access_type=offline&client_id=36711622
 ### Изменение пользователя Google на другой
 
 удаляем  
-`sudo cd /home/$user/.gdrive/ && rm *`
+`sudo cd /home/pi/.gdrive/ && rm *`
 
 снова запускаем с любым аргументом для запуска процесса авторизации:
 
