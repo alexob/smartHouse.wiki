@@ -19,11 +19,11 @@
 `drive list`  
 >Authentication needed  
 Go to the following url in your browser:  
-https://accounts.google.com/o/oauth2/auth?access_type=offline&client_id=367116221053-7n0vf5akeru7on6o2fjinrecpdoe99eg.apps.googleusercontent.com&redirect_uri=urn%3Aie...........    
+https://accounts.google.com/o/oauth2/auth?access_type=offline&client_id=3XXXXXXXX-7n0vf5akXxxxxxxxxxxxxxxxxxxxx99eg.apps.googleusercontent.com&redirect_uri=urn%3Aie...........    
 >
 >Enter verification code:  
 
-копируем ссылку и открываем в браузере, если уже зарегистрированы в Google, если нет регистрируем Google accont, даем разрешения:
+копируем ссылку и открываем в браузере, если уже зарегистрированы в Google, если нет регистрируем Google account, даем разрешения:
 
 
 ![](http://cs5-2.4pda.to/10511792.png)
@@ -66,7 +66,7 @@ https://accounts.google.com/o/oauth2/auth?access_type=offline&client_id=36711622
 `drive list`  
 >Authentication needed  
 Go to the following url in your browser:  
-https://accounts.google.com/o/oauth2/auth?access_type=offline&client_id=367116221053-7n0vf5akeru7on6o2fjinrecpdoe99eg.apps.googleusercontent.com&redirect_uri=urn%3Aie...........    
+https://accounts.google.com/o/oauth2/auth?access_type=offline&client_id=3xxxxxxxxxxxxx-7n0vf5xxxxxxxxxxxxxxxxxxxxxxoe99eg.apps.googleusercontent.com&redirect_uri=urn%3Aie...........    
 >
 >Enter verification code:
 
