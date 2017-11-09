@@ -40,20 +40,22 @@ https://accounts.google.com/o/oauth2/auth?access_type=offline&client_id=3XXXXXXX
 
 `drive upload backup_domoticz.tar.gz`
 
-можно создать скрипт, например gdrive_backup_domoticz.sh
+можно создать скрипт, например domoticz_backup.sh
 
-`nano gdrive_backup_domoticz.sh`
+`nano domoticz_backup.sh`
 
 >#! /bin/sh  
 >  
->tar -czvf backup_domoticz.tar.gz /home/pi/domoticz  
->drive upload backup_domoticz.tar.gz  
+>tar -czvf backup_domoticz.tar.gz /home/pi/domoticz/
+>drive upload --parent 0BXXXXXXXXXXXXXXXXXXHM backup_domoticz.tar.gz
+
+где --parent 0BXXXXXXXXXXXXXXXXXXHM   -  это указание идентификатора папки, куда заливать файл. Если заливать в корень, то это указывать не нужно.
 
 и расписание:
 
 `crontab -e`  
 
-`0 4 * * * /home/pi/gdrive_backup_domoticz.sh`
+`0 4 * * * sudo sh /home/pi/domoticz_backup.sh`
 
 
 ### Изменение пользователя Google на другой
